@@ -1,0 +1,15 @@
+{
+    "company": "Microsoft",
+    "employees": [
+        {
+            "name": "Bill",
+            "age": 20,
+            "department": "Sales"
+        },
+        {
+            "name": "Djon",
+            "age": 20,
+            "department": "Sales"
+        }
+    ]
+}
