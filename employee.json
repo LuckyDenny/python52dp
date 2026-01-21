@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
     "company": "Microsoft",
     "employees": [
@@ -12,4 +13,20 @@
             "department": "Sales"
         }
     ]
+=======
+{
+    "company": "Microsoft",
+    "employees": [
+        {
+            "name": "Bill",
+            "age": 44,
+            "department": "Sales"
+        },
+        {
+            "name": "Djon",
+            "age": 34,
+            "department": "Manager"
+        }
+    ]
+>>>>>>> c44851fdb129e28b76b2e9ae8f479bea8e4b4eca
 }

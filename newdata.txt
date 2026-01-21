@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 Python
 1Hello from python
 2Hello from python
 3Hello from python
 4Hello from python
 add new stradd new strР”РѕРґР°Р»Рё РЅРѕРІРёР№ СЂСЏРґРѕРєР”РѕРґР°Р»Рё РЅРѕРІРёР№ СЂСЏРґРѕРєР”РѕРґР°Р»Рё РЅРѕРІРёР№ СЂСЏРґРѕРєР”РѕРґР°Р»Рё РЅРѕРІРёР№ СЂСЏРґРѕРєДодали новий рядок
+=======
+0 hello from python
+1 hello from python
+2 hello from python
+3 hello from python
+4 hello from python
+дадали новий рядок
+>>>>>>> c44851fdb129e28b76b2e9ae8f479bea8e4b4eca
